@@ -1,0 +1,35 @@
+form h2 {
+    color: green;
+    padding: 0px;
+}
+
+form button {
+    background-color: green;
+}
+form button:hover {
+    background-color: rgb(0, 107, 0);
+}
+
+form input {
+    border: none;
+    background-color: rgb(223, 250, 223);
+}
+
+form input:focus {
+  border: 2px solid green;
+  background-color: rgb(223, 250, 223);
+  outline: none; /* elimina el borde azul predeterminado */
+}
+
+form select {
+  border: 2px solid green;
+}
+
+form option {
+    background-color: rgb(223, 250, 223);
+}
+form option:hover {
+    background-color: rgb(166, 208, 166);
+    outline: none;
+}
+

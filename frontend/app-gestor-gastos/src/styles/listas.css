@@ -1,0 +1,26 @@
+ul li {
+  background-color: rgb(246, 255, 246);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  color: #333;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+ul li:hover {
+  background-color: rgb(227, 242, 227);
+    transform: translateY(-4px);
+}
+
+/* Efecto al pasar el ratón */
+
+ul li strong {
+  font-size: 1.2rem; /* Aumenta el tamaño del texto */
+  color: rgb(0, 107, 0); /* Azul para destacar, puedes cambiarlo */
+}
+
+ul li {
+  line-height: 1.5;
+}

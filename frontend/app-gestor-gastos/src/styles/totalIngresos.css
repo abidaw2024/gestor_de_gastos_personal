@@ -1,0 +1,55 @@
+.total-amount {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin: 1rem auto;
+ 
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.total-amount:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.total-amount h3 {
+  color: #004d00;
+  margin: 0;
+}
+
+/* Contenedor de los tres párrafos */
+.totales {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.8rem;
+}
+
+.totales p {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.totales strong {
+  font-weight: 700;
+}
+
+/* Colores individuales */
+.totales p:nth-child(1) strong {
+  color: green; /* Ingresos */
+}
+
+.totales p:nth-child(2) strong {
+  color: red; /* Gastos */
+}
+
+.totales p:nth-child(3) strong {
+  color: #0056b3; /* Balance */
+}

@@ -1,0 +1,45 @@
+.category-chart {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1rem auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  max-width: 350px;
+}
+
+/* Asegura que el SVG se centre dentro del contenedor */
+.category-chart .recharts-wrapper {
+  margin: 0 auto;
+}
+
+/* Legend compacto y en varias filas */
+.legend-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  line-height: 1.1;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: transparent; /* sin recuadro pesado */
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.legend-label {
+  white-space: nowrap;
+}
